@@ -46,7 +46,7 @@ Most of my work focuses on building practical software—whether that's AI-power
 
 <p align="center">
   <a href="https://johnjomi.dev">
-    <img src="./.github/assets/profile-portal.svg" width="880" alt="John Jomi's portfolio — johnjomi.dev"/>
+    <img src="./.github/assets/profile-portal.svg?v=2" width="880" alt="John Jomi's portfolio — johnjomi.dev"/>
   </a>
 </p>
 
