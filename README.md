@@ -45,8 +45,8 @@ Most of my work focuses on building practical software—whether that's AI-power
 <p align="center"><i>A deeper look beyond the repositories — the journey, the focus, and what comes next.</i></p>
 
 <p align="center">
-  <a href="johnjomi.dev">
-    <img src="./.github/assets/profile-portal.svg" width="880" alt="Enter John Jomi's full profile — the-profile-gules.vercel.app/about"/>
+  <a href="https://johnjomi.dev">
+    <img src="./.github/assets/profile-portal.svg" width="880" alt="John Jomi's portfolio — johnjomi.dev"/>
   </a>
 </p>
 
